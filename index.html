@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salt’n Pepper Layout</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+    header {
+      background: #333;
+      color: #d39292;
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+    header nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 18px;
+      transition: color 0.3s ease;
+    }
+    header nav a:hover {
+      color: #f8c146;
+    }
+    .hero {
+      height: 320px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      text-align: center;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+    }
+    .hero h1 {
+      font-size: 42px;
+      font-weight: bold;
+      font-style: oblique;
+      color: #f8c146;
+    }
+    .brands {
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .brands h2 {
+      font-size: 28px;
+      margin-bottom: 25px;
+    }
+    .brand-cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+    }
+    .brand-card {
+      width: 220px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 15px;
+      background: #fff;
+      transition: transform 0.3s ease;
+    }
+    .brand-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    }
+    .brand-card img {
+      max-width: 100%;
+      border-radius: 6px;
+      margin-bottom: 10px;
+       object-fit: cover;
+       height: 200px;
+    }
+    .franchises {
+      padding: 50px 20px;
+      background: #f9f9f9;
+    }
+    .franchises h2 {
+      text-align: center;
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+    .franchise-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+    .franchise-item {
+      border: 1px solid #ddd;
+      padding: 20px;
+      border-radius: 8px;
+      background: #fff;
+      transition: box-shadow 0.3s ease;
+    }
+    .franchise-item:hover {
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    }
+    .franchise-item h3 {
+      margin-bottom: 12px;
+      font-size: 20px;
+      color: #444;
+    }
+    footer {
+      background: #222;
+      color: #ddd;
+      padding: 40px 20px;
+    }
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+      justify-content: space-between;
+    }
+    .footer-section {
+      flex: 1;
+      min-width: 220px;
+    }
+    .footer-section h3 {
+      margin-bottom: 12px;
+      color: #fff;
+    }
+    footer a {
+      color: #ddd;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 6px;
+      transition: color 0.3s ease;
+    }
+    footer a:hover {
+      color: #f8c146;
+    }
+    footer p {
+      margin-top: 10px;
+      font-size: 14px;
+    }
+    footer .copy {
+      text-align: center;
+      margin-top: 25px;
+      font-size: 13px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Salt’n Pepper</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About Us</a>
+      <a href="#">Publications</a>
+      <a href="#">Feedback</a>
+      <a href="#">Franchise</a>
+      <a href="#">Order Online</a>
+    </nav>
+  </header>
+  <section class="hero">
+    <h1>Welcome to Salt’n Pepper</h1>
+  </section>
+  <section class="brands">
+    <h2>Our Brands</h2>
+    <div class="brand-cards">
+      <div class="brand-card">
+        <img src="./images/biryani.jfif" alt="Brand 1">
+        <p>Order Now</p>
+      </div>
+      <div class="brand-card">
+        <img src="./images/image 1.jpg" alt="Brand 2">
+        <p>Order Now</p>
+      </div>
+      <div class="brand-card">
+        <img src="./images/image 2.jpg" alt="Brand 3">
+        <p>Reserve a Table</p>
+      </div>
+      <div class="brand-card">
+        <img src="./images/img 3.jpg" alt="Brand 4">
+        <p>Order Now</p>
+      </div>
+    </div>
+  </section>
+  <section class="franchises">
+    <h2>Our Franchises</h2>
+    <div class="franchise-list">
+      <div class="franchise-item">
+        <h3>Islamabad</h3>
+        <p>Plot #55, Shabbir Plaza, F-6, Islamabad</p>
+        <p>Phone: 051-2604904-6</p>
+      </div>
+      <div class="franchise-item">
+        <h3>Faisalabad</h3>
+        <p>4-Kohinoor City, Faisalabad</p>
+        <p>Phone: 041-8711404</p>
+      </div>
+      <div class="franchise-item">
+        <h3>Bahawalpur</h3>
+        <p>D.C Chowk, opposite Commissioner House</p>
+        <p>Phone: 062-2740271-2</p>
+      </div>
+      <div class="franchise-item">
+        <h3>Lahore (Express)</h3>
+        <p>93-Y Phase III, DHA, Lahore</p>
+        <p>Phone: 042-111-100-678</p>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Site Links</h3>
+        <a href="#">Home</a>
+        <a href="#">About Us</a>
+        <a href="#">Publications</a>
+        <a href="#">Franchise</a>
+        <a href="#">Feedback</a>
+        <a href="#">Contact Us</a>
+      </div>
+      <div class="footer-section">
+        <h3>Contact Us</h3>
+        <p>Foodconsults (Pvt) Ltd</p>
+        <p>23-Usman Block, New Garden Town, Lahore</p>
+        <p>Phone: +92 42 358 50931 / 30</p>
+        <p>Email: info@example.com</p>
+        <p>Delivery: +92 42 111 100 678 / +92 03 111 444 610</p>
+      </div>
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <p>Facebook | Instagram | Twitter</p>
+      </div>
+    </div>
+    <p class="copy">@ 2025 Salt’n Pepper Restaurant</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,63 @@
+/* actions */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.branch-select {
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.06);
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+.icon-btn {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.04);
+  color: #fff;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* login dropdown */
+.login-wrap { position: relative; }
+.login-dropdown {
+  position: absolute;
+  right: 0;
+  top: 48px;
+  width: 320px;
+  background: var(--card);
+  border: 1px solid rgba(255,255,255,0.03);
+  border-radius: 10px;
+  padding: 14px;
+  display: none;
+  box-shadow: 0 14px 40px rgba(0,0,0,0.6);
+}
+.login-dropdown label {
+  font-size: 12px;
+  color: var(--muted);
+  display: block;
+  margin-bottom: 6px;
+}
+.login-dropdown input {
+  width: 100%;
+  padding: 10px; /* fixed from Padding */
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.04);
+  background: transparent;
+  color: #fff;
+  margin-bottom: 10px;
+}
+.ld-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.ld-footer {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 8px;
+  border-top: 1px solid rgba(255,255,255,0.02);
+  padding-top: 8px;
+}
